@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --layali-midnight: #10251F;
+    --layali-charcoal: #151614;
+    --layali-gold: #C6A46B;
+    --layali-ivory: #F5F0E6;
+    --layali-sand: #D8C8A9;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #151614;
+    color: #F5F0E6;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-arabic {
+    font-family: 'Noto Naskh Arabic', serif;
+  }
+}
+
+/* Subtle Arabian geometric lattice border pattern using pure CSS radial/conic hairlines */
+.arabian-lattice-dark {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(198, 164, 107, 0.06) 1px, transparent 1px),
+    linear-gradient(45deg, rgba(198, 164, 107, 0.03) 25%, transparent 25%, transparent 75%, rgba(198, 164, 107, 0.03) 75%),
+    linear-gradient(-45deg, rgba(198, 164, 107, 0.03) 25%, transparent 25%, transparent 75%, rgba(198, 164, 107, 0.03) 75%);
+  background-size: 48px 48px;
+}
+
+.arabian-lattice-ivory {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(16, 37, 31, 0.045) 1px, transparent 1px),
+    linear-gradient(45deg, rgba(198, 164, 107, 0.05) 25%, transparent 25%, transparent 75%, rgba(198, 164, 107, 0.05) 75%),
+    linear-gradient(-45deg, rgba(198, 164, 107, 0.05) 25%, transparent 25%, transparent 75%, rgba(198, 164, 107, 0.05) 75%);
+  background-size: 56px 56px;
+}
+
+/* Hide scrollbars cleanly for horizontal category rail on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

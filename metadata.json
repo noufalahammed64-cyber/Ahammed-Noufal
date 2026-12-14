@@ -1,0 +1,6 @@
+{
+  "name": "LAYALI — The Art of Arabian Hospitality",
+  "description": "Luxury Arabian restaurant experience featuring an editorial digital menu, table reservations, location map, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
